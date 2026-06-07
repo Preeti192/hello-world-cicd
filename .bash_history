@@ -59,3 +59,100 @@ uid                      Jenkins Project
 java -version
 sudo install jenkins
 install --help
+sudo install jenkins
+sudo apt-get install jenkins -y
+sudo systemctl start jen kins
+sudo systemctl start jenkins
+sudo systemctl enable jenkins
+sudo systemctl status jenkins
+cat /var/lib/jenkins/secrets/initialAdminPassword
+sudo cat /var/lib/jenkins/secrets/initialAdminPassword
+mkdir hello-world-cicd
+cd hello-world-cicd
+cd ..
+touch app.js
+nano app.js
+vi app.js
+node app.js
+sudo apt install nodejs
+node app.js
+npm init
+sudo apt install npm
+npm init
+touch package.json
+vi package.json
+vi app.js
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/<your-username>/hello-world-cicd.git
+git branch -M main
+git push -u origin main
+git remote add origin https://github.com/Preeti192/hello-world-cicd 
+git branch -M main
+git push -u origin main
+git remote add origin https://github.com/Preeti192/hello-world-cicd.git 
+git remote add origin https://github.com/Preeti192/hello-world-cicd.git
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/Preeti192/hello-world-cicd.git
+git branch -M main
+git push -u origin main
+YOUR-USERNAME
+git config --global user.name "Preeti"
+git config --global user.email "preetisrivastava978@gmail.com"
+git config --list
+git push -u origin main
+git remote add origin https://github.com/Preeti/hello-world-cicd.git
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/Preeti/hello-world-cicd.git
+git branch -M main
+git push -u origin main
+git remote -v
+git remote set-url origin
+https://github.com/Preeti192/hello-world-cicd.git
+git remote set-url origin
+https://github.com/Preeti192/hello-world-cicd.git
+https://github.com/Preeti/hello-world-cicd.git
+git remote add origin https://github.com/Preeti192/hello-world-cicd.git
+git branch -M main
+git push -u origin main
+git remote add origin https://github.com/Preeti/hello-world-cicd.git
+git push -u origin main
+git remote -v
+git remote set-url origin
+https://github.com/preeti/hello-world-cicd.git
+https://github.com/Preeti/hello-world-cicd.git
+https://github.com/Preeti/hello-world.git
+git remote -v
+git remote add origin
+https://github.com/preeti/hello-world.git
+pwd
+ls -la
+git status
+git init
+git remote add origin
+https://github.com/preeti/hello-world-cicd.git
+https://github.com/preeti/hello-world-cicd
+https://github.com/preeti192/hello-world-cicd
+ls
+cd hello-world-cicd/
+ls
+cd ..
+pwd
+git push -u origin main
+git config --global user.name "Preeti192"
+git config --global user.email "chikusrivastava192@gmail.com"
+git init
+ls
+git add .
+git commit -m "First commit"
+git remote add origin https://github.com/Preeti192/hello-world-cicd.git
+git branch -M main
+git push -u origin main
+git config user.name
+git config user.email
+git push -u origin main

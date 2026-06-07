@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :wq
-|2,0,1780847183,,"wq"
+|2,0,1780855403,,"wq"
 :q
 |2,0,1780846535,,"q"
 
@@ -27,30 +27,57 @@
 # Registers:
 
 # File marks:
-'0  1  0  ~/app.js
-|4,48,1,0,1780847183,"~/app.js"
-'1  7  0  ~/package.json
-|4,49,7,0,1780847132,"~/package.json"
-'2  1  25  ~/app.js
-|4,50,1,25,1780846549,"~/app.js"
+'0  33  56  ~/.github/workflows/ci-cd.yml
+|4,48,33,56,1780855403,"~/.github/workflows/ci-cd.yml"
+'1  1  0  ~/app.js
+|4,49,1,0,1780847183,"~/app.js"
+'2  7  0  ~/package.json
+|4,50,7,0,1780847132,"~/package.json"
+'3  1  25  ~/app.js
+|4,51,1,25,1780846549,"~/app.js"
 
 # Jumplist (newest first):
+-'  33  56  ~/.github/workflows/ci-cd.yml
+|4,39,33,56,1780855403,"~/.github/workflows/ci-cd.yml"
+-'  1  0  ~/.github/workflows/ci-cd.yml
+|4,39,1,0,1780855373,"~/.github/workflows/ci-cd.yml"
+-'  1  0  ~/app.js
+|4,39,1,0,1780847183,"~/app.js"
 -'  1  0  ~/app.js
 |4,39,1,0,1780847183,"~/app.js"
 -'  7  0  ~/package.json
 |4,39,7,0,1780847132,"~/package.json"
 -'  7  0  ~/package.json
 |4,39,7,0,1780847132,"~/package.json"
+-'  7  0  ~/package.json
+|4,39,7,0,1780847132,"~/package.json"
+-'  7  0  ~/package.json
+|4,39,7,0,1780847132,"~/package.json"
 -'  1  0  ~/package.json
 |4,39,1,0,1780847103,"~/package.json"
 -'  1  0  ~/package.json
 |4,39,1,0,1780847103,"~/package.json"
+-'  1  0  ~/package.json
+|4,39,1,0,1780847103,"~/package.json"
+-'  1  0  ~/package.json
+|4,39,1,0,1780847103,"~/package.json"
+-'  1  25  ~/app.js
+|4,39,1,25,1780846549,"~/app.js"
+-'  1  25  ~/app.js
+|4,39,1,25,1780846549,"~/app.js"
 -'  1  25  ~/app.js
 |4,39,1,25,1780846549,"~/app.js"
 -'  1  25  ~/app.js
 |4,39,1,25,1780846549,"~/app.js"
 
 # History of marks within files (newest to oldest):
+
+> ~/.github/workflows/ci-cd.yml
+	*	1780855401	0
+	"	33	56
+	^	33	57
+	.	33	56
+	+	33	56
 
 > ~/app.js
 	*	1780847182	0
